@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="A little space, just for your birthday.">
+  <title>Happy Birthday ♥</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='50' font-size='50'%3E💚%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header"><span class="wordmark">Happy Birthday Lucy <span>♥</span></span><span class="header-date">Dec. 6 2026</span></header>
+    <nav class="site-nav" aria-label="Main pages"><span id="page-links"></span></nav>
+    <main class="page-content" id="page-content" aria-labelledby="page-title"></main>
+      <aside class="music-sidebar" aria-label="Your birthday soundtrack">
+        <section class="music-panel" id="music-panel" aria-label="Music mixer">
+          <div class="music-video" id="music-video"><p class="music-placeholder">Your soundtrack is loading.</p></div>
+          <hgroup class="track-heading"><h3 id="track-title">Rain</h3><p id="track-artist">Sleep Token</p></hgroup>
+          <nav class="transport" aria-label="Music playback"><button id="music-previous" type="button" aria-label="Previous track">⏮</button><button id="music-toggle" type="button" aria-label="Play music" aria-pressed="false"><span aria-hidden="true">▶</span></button><button id="music-next" type="button" aria-label="Next track">⏭</button></nav>
+          <p id="music-status" class="music-status" role="status" hidden></p>
+          <label class="volume-control" for="music-volume"><span>Volume</span><input id="music-volume" type="range" min="0" max="100" step="1" value="25" aria-label="Background music volume"><output id="volume-value" for="music-volume">25%</output></label>
+          <section class="queue-section" aria-labelledby="queue-title"><h3 id="queue-title">Playlist <span id="queue-count"></span></h3><div id="music-queue" tabindex="0" role="group" aria-label="Scrollable playlist"></div></section>
+        </section>
+      </aside>
+  </div>
+  <noscript><p class="no-script">Please enable JavaScript to see your birthday page and playlist.</p></noscript>
+</body>
+</html>
